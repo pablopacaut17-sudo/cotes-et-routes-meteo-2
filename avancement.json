@@ -1,0 +1,44 @@
+{
+ "maj_annee_en_cours": "2026-12-08",
+ "annees_vides": {
+  "LLBG": [
+   2000
+  ],
+  "EDDL": [
+   2008,
+   2004,
+   2000
+  ],
+  "LGAV": [
+   2000
+  ],
+  "EDDH": [
+   2008,
+   2004,
+   2000
+  ],
+  "EDDK": [
+   2008,
+   2004,
+   2000
+  ],
+  "NZCH": [
+   2008,
+   2006,
+   2005,
+   2004
+  ]
+ },
+ "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
+ "aeroports_prevus": 110,
+ "aeroports_ranges": 50,
+ "aeroports_restants": 61,
+ "restants": 61,
+ "fichiers": 1311,
+ "bulletins": 16521201,
+ "taille_mo": 250.2,
+ "plein": false,
+ "sans_donnees": [],
+ "maj": "2026-12-08 08:38 UTC",
+ "etat": "rattrapage en cours"
+}
