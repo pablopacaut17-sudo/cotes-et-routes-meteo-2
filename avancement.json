@@ -27,18 +27,232 @@
    2006,
    2005,
    2004
+  ],
+  "NTGA": [
+   2026
+  ],
+  "NTHE": [
+   2026
+  ],
+  "FMCV": [
+   2026
+  ],
+  "NTGD": [
+   2026
+  ],
+  "NTMN": [
+   2026
+  ],
+  "NTGU": [
+   2026
+  ],
+  "TFFB": [
+   2026
+  ],
+  "NWWC": [
+   2026
+  ],
+  "NTTB": [
+   2022
+  ],
+  "FMNQ": [
+   2026
+  ],
+  "LFSL": [
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "FMNA": [
+   2016
+  ],
+  "TFFA": [
+   2026
+  ],
+  "FMNO": [
+   2026
+  ],
+  "NTGF": [
+   2026
+  ],
+  "NTGB": [
+   2026
+  ],
+  "NTKH": [
+   2026
+  ],
+  "FOGX": [
+   2026
+  ],
+  "TFFM": [
+   2026
+  ],
+  "NTGJ": [
+   2026
+  ],
+  "NTGH": [
+   2026
+  ],
+  "NTTO": [
+   2023,
+   2022,
+   2021,
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "NTTH": [
+   2026
+  ],
+  "NWWE": [
+   2026
+  ],
+  "NTKA": [
+   2026
+  ],
+  "NTGK": [
+   2026
+  ],
+  "NWWD": [
+   2026
+  ],
+  "NWWK": [
+   2026
+  ],
+  "FOOL": [
+   2006,
+   2005,
+   2004,
+   2000
+  ],
+  "SOOM": [
+   2026
+  ],
+  "NWWL": [
+   2026
+  ],
+  "LFHP": [
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2007,
+   2001
+  ],
+  "LFTZ": [
+   2026
+  ],
+  "NTTP": [
+   2026
+  ],
+  "NWWR": [
+   2026
+  ],
+  "NTGM": [
+   2026
+  ],
+  "FOOK": [
+   2025,
+   2024,
+   2023,
+   2020,
+   2019,
+   2018,
+   2015,
+   2014,
+   2013,
+   2012,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "FMSM": [
+   2026
+  ],
+  "FMMV": [
+   2026
+  ],
+  "NTTM": [
+   2026
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 110,
- "aeroports_ranges": 50,
- "aeroports_restants": 61,
- "restants": 61,
- "fichiers": 1311,
- "bulletins": 16521201,
- "taille_mo": 250.2,
+ "aeroports_ranges": 77,
+ "aeroports_restants": 0,
+ "restants": 0,
+ "fichiers": 1997,
+ "bulletins": 24905458,
+ "taille_mo": 361.5,
  "plein": false,
- "sans_donnees": [],
- "maj": "2026-12-08 08:38 UTC",
- "etat": "rattrapage en cours"
+ "sans_donnees": [
+  "FMCV",
+  "FMMV",
+  "FMNO",
+  "FMNQ",
+  "FMSM",
+  "FOGX",
+  "LFTZ",
+  "NTGA",
+  "NTGB",
+  "NTGD",
+  "NTGF",
+  "NTGH",
+  "NTGJ",
+  "NTGK",
+  "NTGM",
+  "NTGU",
+  "NTHE",
+  "NTKA",
+  "NTKH",
+  "NTMN",
+  "NTTH",
+  "NTTM",
+  "NTTP",
+  "NWWC",
+  "NWWD",
+  "NWWE",
+  "NWWK",
+  "NWWL",
+  "NWWR",
+  "SOOM",
+  "TFFA",
+  "TFFB",
+  "TFFM"
+ ],
+ "maj": "2026-12-08 10:27 UTC",
+ "etat": "complet"
 }
