@@ -646,7 +646,7 @@
  "restants": 0,
  "fichiers": 7817,
  "bulletins": 96948567,
- "taille_mo": 1468.0,
+ "taille_mo": 1468.2,
  "plein": false,
  "sans_donnees": [
   "FMCV",
@@ -696,6 +696,6 @@
   "YPMQ",
   "YSWG"
  ],
- "maj": "2026-12-11 01:26 UTC",
+ "maj": "2026-12-11 02:46 UTC",
  "etat": "complet"
 }
