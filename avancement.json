@@ -642,10 +642,10 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 350,
  "aeroports_ranges": 304,
- "aeroports_restants": 0,
- "restants": 0,
- "fichiers": 7817,
- "bulletins": 96948567,
+ "aeroports_restants": 188,
+ "restants": 188,
+ "fichiers": 7933,
+ "bulletins": 96948571,
  "taille_mo": 1471.7,
  "plein": false,
  "sans_donnees": [
@@ -696,6 +696,6 @@
   "YPMQ",
   "YSWG"
  ],
- "maj": "2026-12-31 21:59 UTC",
- "etat": "complet"
+ "maj": "2027-01-01 04:02 UTC",
+ "etat": "rattrapage en cours"
 }
