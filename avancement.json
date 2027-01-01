@@ -197,7 +197,8 @@
    2003,
    2002,
    2001,
-   2000
+   2000,
+   2027
   ],
   "FMSM": [
    2026
@@ -642,11 +643,11 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 350,
  "aeroports_ranges": 304,
- "aeroports_restants": 19,
- "restants": 19,
+ "aeroports_restants": 18,
+ "restants": 18,
  "fichiers": 8102,
  "bulletins": 96948621,
- "taille_mo": 1471.7,
+ "taille_mo": 1471.8,
  "plein": false,
  "sans_donnees": [
   "FMCV",
@@ -696,6 +697,6 @@
   "YPMQ",
   "YSWG"
  ],
- "maj": "2027-01-01 11:36 UTC",
+ "maj": "2027-01-01 14:08 UTC",
  "etat": "rattrapage en cours"
 }
